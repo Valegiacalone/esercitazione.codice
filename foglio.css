@@ -5,3 +5,30 @@ background-color: #e6f7ff;
 margin: 0;
 padding: 20px;
 }
+
+h1
+{
+text-align: center;
+color: #003366;
+}
+
+h2
+{
+color: #0099cc;
+}
+
+p
+{
+font-size: 16px;
+line-height: 1.5;
+color: #000000;
+}
+
+table
+{border-collapse: collapse; * Unisce i bordi delle celle *
+
+width: 80%; /* Larghezza della tabella del 80% della larghezza del contenitore padre *
+
+margin: 20px auto; /* Margini superiori e inferiori di 20px e margini laterali automatici */
+
+background-color: #fff; /* Colore di sfondo della tabella (bianco) */
