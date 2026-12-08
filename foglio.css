@@ -25,10 +25,22 @@ color: #000000;
 }
 
 table
-{border-collapse: collapse; * Unisce i bordi delle celle *
-
+{
+border-collapse: collapse; /* Unisce i bordi delle celle *
 width: 80%; /* Larghezza della tabella del 80% della larghezza del contenitore padre *
-
 margin: 20px auto; /* Margini superiori e inferiori di 20px e margini laterali automatici */
-
 background-color: #fff; /* Colore di sfondo della tabella (bianco) */
+}
+
+th,td
+{
+border: 1px solid #0099cc; /* Spessore e colore del bordo delle celle (blu chiaro) */
+padding: 10px; /* Spaziatura interna delle celle di 10px */
+text-align: left; /* Allineamento del testo a sinistra nelle celle */
+}
+
+th
+{
+color: white; /* Colore del testo dell'intestazione delle celle (bianco) */
+background-color: #003366; /* Colore di sfondo (blu scuro) */
+}
