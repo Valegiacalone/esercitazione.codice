@@ -27,7 +27,7 @@ color: #000000;
 table
 {
 border-collapse: collapse; /* Unisce i bordi delle celle */
-width: 80%; /* Larghezza della tabella del 80% della larghezza del contenitore padre *
+width: 80%; /* Larghezza della tabella del 80% della larghezza del contenitore padre */
 margin: 20px auto; /* Margini superiori e inferiori di 20px e margini laterali automatici */
 background-color: #fff; /* Colore di sfondo della tabella (bianco) */
 }
